@@ -1,0 +1,13 @@
+# Docker installs CPU PyTorch separately.
+kaggle
+numpy
+pandas
+scipy
+matplotlib
+plotly
+scikit-learn
+streamlit
+mlflow==2.22.0
+torch
+torch-geometric
+pytest
