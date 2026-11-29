@@ -1,0 +1,15 @@
+artifact_uri: file:///kaggle/working/mlruns/845705298439429214/d0b70b932ea441b88cd361b16253bea4/artifacts
+end_time: 1795705229238
+entry_point_name: ''
+experiment_id: '845705298439429214'
+lifecycle_stage: active
+run_id: d0b70b932ea441b88cd361b16253bea4
+run_name: gnn_3events_tracked
+run_uuid: d0b70b932ea441b88cd361b16253bea4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795704533737
+status: 3
+tags: []
+user_id: root
