@@ -1,0 +1,19 @@
+# Local data and generated app inputs
+/data/
+/app/demo_tracks_revised.csv
+/app/best_gnn_3events.pt
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local credentials and settings
+.env
+.env.*
+!.env.example
+kaggle.json
+.vscode/
+
+# Kept mlruns/ for the MLflow records.
